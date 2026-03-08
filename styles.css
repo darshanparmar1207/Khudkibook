@@ -1,0 +1,940 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #000;
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1512px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #E8E8E8;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 76px;
+    height: 76px;
+    border-radius: 8px;
+}
+
+.brand-name {
+    font-size: 20px;
+    font-weight: 400;
+    color: #000;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #cf5e34;
+}
+
+.nav-link.active {
+    color: #000;
+    font-weight: 600;
+}
+
+.login-btn {
+    background: #cf5e34;
+    color: #fff !important;
+    padding: 10px 25px;
+    border-radius: 13px;
+}
+
+.login-btn.active {
+    color: #fff !important;
+}
+
+.login-btn:hover {
+    background: #b54a28;
+    color: #fff !important;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 60px 0;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-family: 'Josefin Slab', serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    line-height: 1.4;
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 400px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 13px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: 'Inter', sans-serif;
+}
+
+.btn-primary {
+    background: #cf5e34;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #b54a28;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #faca86;
+    color: #000;
+}
+
+.btn-secondary:hover {
+    background: #f0ba76;
+    transform: translateY(-2px);
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* Features Section */
+.features-section {
+    padding: 60px 0;
+    border-top: 1px solid #E8E8E8;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background: #faca86;
+    padding: 30px;
+    border-radius: 11px;
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.feature-card .arrow {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 24px;
+}
+
+/* Search Section */
+.search-section {
+    padding: 40px 0;
+}
+
+.search-banner {
+    background: #cf5e34;
+    padding: 20px;
+    border-radius: 11px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-banner h2 {
+    color: #fff;
+    font-size: 32px;
+}
+
+.search-box {
+    background: #f7c988;
+    padding: 40px;
+    border-radius: 11px;
+}
+
+.search-label {
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.search-controls {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.university-select {
+    background: #cf5e34;
+    color: #000;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 13px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.search-input-wrapper {
+    flex: 1;
+    display: flex;
+    gap: 10px;
+}
+
+.search-input {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 11px;
+    font-size: 16px;
+}
+
+.search-btn {
+    background: rgba(207, 94, 52, 0.45);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 11px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.search-btn:hover {
+    background: #cf5e34;
+    color: #fff;
+}
+
+/* Login Section */
+.login-section {
+    padding: 100px 0;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+}
+
+.login-title {
+    font-family: 'Josefin Slab', serif;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.login-card {
+    max-width: 485px;
+    margin: 0 auto;
+    background: #faca86;
+    padding: 60px 40px;
+    border-radius: 11px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-input {
+    padding: 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-family: 'Josefin Slab', serif;
+}
+
+.checkbox-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-input {
+    width: 18px;
+    height: 18px;
+}
+
+.forgot-password {
+    text-align: center;
+    color: #000;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: 'Josefin Slab', serif;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 60px 0;
+    min-height: 60vh;
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.contact-info h1 {
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.contact-details p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Categories Section */
+.categories-section {
+    padding: 60px 0;
+    min-height: 60vh;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.category-card {
+    background: #cf5e34;
+    padding: 50px 30px;
+    border-radius: 11px;
+    text-align: center;
+    color: #fff;
+    transition: transform 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-icon {
+    font-size: 64px;
+    margin-bottom: 20px;
+}
+
+.category-card h3 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+/* Books Section */
+.info-banner {
+    background: #faca86;
+    padding: 40px 0;
+}
+
+.banner-content {
+    text-align: center;
+}
+
+.banner-text {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.banner-subtext {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 20px;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+}
+
+.books-search {
+    padding: 40px 0;
+}
+
+.books-grid-section {
+    padding: 40px 0;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.book-card {
+    background: #faca86;
+    padding: 20px;
+    border-radius: 11px;
+    text-align: center;
+}
+
+.book-image {
+    margin-bottom: 20px;
+}
+
+.book-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: #d9d9d9;
+    padding: 20px;
+    border-radius: 11px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.page-btn {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 5px 15px;
+    transition: background 0.3s;
+}
+
+.page-btn:hover {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.page-btn.active {
+    background: #faca86;
+    border-radius: 5px;
+}
+
+.page-dots {
+    font-size: 28px;
+}
+
+/* About Section */
+.about-section {
+    padding: 60px 0;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.about-description {
+    font-family: 'Josefin Slab', serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 11px;
+}
+
+.mission-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.mission-image img {
+    width: 100%;
+    border-radius: 11px;
+}
+
+.mission-text h2 {
+    font-family: 'Josefin Slab', serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.vision-title {
+    text-decoration: underline;
+    margin-top: 30px;
+}
+
+.mission-text p {
+    font-family: 'Josefin Slab', serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+.footer {
+    background: #1F1F1F;
+    color: #fff;
+    padding: 60px 0 30px;
+    margin-top: 80px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.footer-section h4 {
+    font-size: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #fff;
+}
+
+.footer-section p {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.footer-section a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    margin-bottom: 8px;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: #faca86;
+}
+
+.footer-input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 11px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .nav-menu {
+        gap: 20px;
+    }
+    
+    .nav-link {
+        font-size: 16px;
+    }
+    
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .brand-name {
+        font-size: 18px;
+    }
+    
+    .hero-content,
+    .about-content,
+    .mission-content,
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-image {
+        max-width: 100%;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+    
+    .search-banner h2 {
+        font-size: 24px;
+    }
+    
+    .about-description {
+        font-size: 24px;
+    }
+    
+    .mission-text h2 {
+        font-size: 28px;
+    }
+    
+    .mission-text p {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 15px 0;
+    }
+    
+    .nav-wrapper {
+        justify-content: center;
+    }
+    
+    .nav-menu {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+    
+    .nav-link {
+        font-size: 14px;
+    }
+    
+    .login-btn {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+    
+    .hero-section {
+        padding: 40px 0;
+    }
+    
+    .hero-text h1 {
+        font-size: 28px;
+    }
+    
+    .features-section {
+        padding: 40px 0;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .search-section {
+        padding: 30px 0;
+    }
+    
+    .search-box {
+        padding: 30px 20px;
+    }
+    
+    .search-controls {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .university-select {
+        width: 100%;
+        font-size: 16px;
+    }
+    
+    .search-input-wrapper {
+        width: 100%;
+    }
+    
+    .books-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 20px;
+    }
+    
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .contact-info h1 {
+        font-size: 28px;
+    }
+    
+    .banner-text,
+    .banner-subtext {
+        font-size: 18px;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .social-item {
+        font-size: 18px;
+    }
+    
+    .pagination {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+    
+    .page-btn {
+        font-size: 20px;
+        padding: 5px 10px;
+    }
+    
+    .footer {
+        padding: 40px 0 20px;
+        margin-top: 60px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .brand-name {
+        font-size: 16px;
+    }
+    
+    .nav-menu {
+        gap: 10px;
+        font-size: 12px;
+    }
+    
+    .nav-link {
+        font-size: 12px;
+    }
+    
+    .login-btn {
+        padding: 6px 15px;
+        font-size: 12px;
+    }
+    
+    .hero-text h1 {
+        font-size: 24px;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    .feature-card {
+        padding: 20px;
+    }
+    
+    .feature-card h3 {
+        font-size: 18px;
+    }
+    
+    .feature-card p {
+        font-size: 14px;
+    }
+    
+    .search-banner h2 {
+        font-size: 18px;
+        padding: 5px;
+    }
+    
+    .search-box {
+        padding: 20px 15px;
+    }
+    
+    .university-select,
+    .search-input {
+        font-size: 14px;
+        padding: 12px 15px;
+    }
+    
+    .search-btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+    
+    .login-section {
+        padding: 60px 0;
+    }
+    
+    .login-title {
+        font-size: 32px;
+    }
+    
+    .login-card {
+        padding: 40px 20px;
+    }
+    
+    .form-input {
+        padding: 15px;
+        font-size: 14px;
+    }
+    
+    .contact-info h1 {
+        font-size: 24px;
+    }
+    
+    .contact-details p {
+        font-size: 16px;
+    }
+    
+    .category-card {
+        padding: 40px 20px;
+    }
+    
+    .category-card h3 {
+        font-size: 20px;
+    }
+    
+    .category-icon {
+        font-size: 48px;
+    }
+    
+    .books-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .banner-text,
+    .banner-subtext {
+        font-size: 16px;
+    }
+    
+    .social-item {
+        font-size: 16px;
+    }
+    
+    .about-section {
+        padding: 40px 0;
+    }
+    
+    .about-description {
+        font-size: 20px;
+    }
+    
+    .mission-content {
+        gap: 30px;
+    }
+    
+    .mission-text h2 {
+        font-size: 24px;
+    }
+    
+    .mission-text p {
+        font-size: 18px;
+    }
+    
+    .pagination {
+        max-width: 100%;
+    }
+    
+    .page-btn {
+        font-size: 18px;
+        padding: 3px 8px;
+    }
+    
+    .page-dots {
+        font-size: 18px;
+    }
+}

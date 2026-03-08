@@ -2,92 +2,129 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>KhudKiBook</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
+    <title>Khudkibook - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Josefin+Slab:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-
-<!-- Navbar -->
-<header class="navbar">
-    <div class="logo">Khudkibook</div>
-    <nav>
-        <ul class="nav-links">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Books</a></li>
-            <li><a href="#">Categories</a></li>
-            <li><a href="#">Contact</a></li>
-            <li><a href="#" class="login-btn">Login</a></li>
-        </ul>
-    </nav>
-</header>
-
-<!-- Hero Section -->
-<section class="hero">
-    <h1>Your one-stop destination for reliable notes, resources, and exam-ready materials.</h1>
-    <p>Organized Study Materials | Multi University Support | Easy Download Access</p>
-</section>
-
-<!-- Features Section -->
-<section class="features">
-    <div class="feature-box">
-        <h3>Organized Study Materials</h3>
-        <p>Access subject-wise structured notes, PDFs, and resources in one place.</p>
-    </div>
-
-    <div class="feature-box">
-        <h3>Multi University Support</h3>
-        <p>Study materials and old papers available for multiple universities.</p>
-    </div>
-
-    <div class="feature-box">
-        <h3>Old Papers</h3>
-        <p>Access previous years question papers for better exam preparation.</p>
-    </div>
-
-    <div class="feature-box">
-        <h3>Easy Download Access</h3>
-        <p>Download high-quality study materials instantly.</p>
-    </div>
-</section>
-
-<!-- Search Section -->
-<section class="search-section">
-    <h2>Find Your Book / Paper</h2>
-    <div class="search-box">
-        <input type="text" placeholder="Enter Subject Code / Subject Name">
-        <button>Search</button>
-    </div>
-</section>
-
-<!-- Footer -->
-<footer class="footer">
-    <div class="footer-container">
-        <div>
-            <h4>Contact Us</h4>
-            <p>Email: Khudkibook@gmail.com</p>
-            <p>Contact: 122121212</p>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo-section">
+                    <img src="bg.png" alt="Khudkibook Logo" class="logo">
+                    <span class="brand-name">Khudkibook</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="books.html" class="nav-link">Books</a>
+                    <a href="categories.html" class="nav-link">Categories</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link login-btn">Login</a>
+                </nav>
+            </div>
         </div>
+    </header>
 
-        <div>
-            <h4>Quick Links</h4>
-            <p>Privacy Policy</p>
-            <p>About</p>
-            <p>Contact Us</p>
-            <p>Books</p>
-            <p>Categories</p>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Your one-stop destination for reliable notes, resources, and exam-ready materials.</h1>
+                    <button class="btn btn-primary">Explore Books</button>
+                </div>
+                <div class="hero-image">
+                    <img src="illustration/undraw_learning-to-sketch_uaxi.png" alt="Learning Illustration">
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div>
-            <h4>Join Us</h4>
-            <input type="email" placeholder="Enter Your Email">
-            <button>Submit</button>
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Organized Study Materials</h3>
+                    <p>Access subject-wise structured notes, PDFs, and resources in one place.</p>
+                    <span class="arrow">→</span>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⬇️</div>
+                    <h3>Easy Download Access</h3>
+                    <p>Download high-quality study materials instantly.</p>
+                    <span class="arrow">→</span>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📄</div>
+                    <h3>Old Papers</h3>
+                    <p>Access previous years question papers for better exam preparation.</p>
+                    <span class="arrow">→</span>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏛️</div>
+                    <h3>Multi University Support</h3>
+                    <p>Study materials and old papers available for multiple universities.</p>
+                    <span class="arrow">→</span>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <p class="copyright">© 2026 Khudkibook. All Rights Reserved.</p>
-</footer>
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-banner">
+                <h2>🎉 We are back with Multi University 🎉</h2>
+            </div>
+            <div class="search-box">
+                <p class="search-label">Find Your Book / Paper</p>
+                <div class="search-controls">
+                    <select class="university-select">
+                        <option>University</option>
+                        <option>VTU</option>
+                        <option>BU</option>
+                        <option>KU</option>
+                    </select>
+                    <div class="search-input-wrapper">
+                        <input type="text" placeholder="Enter Subject Code / Subject Name" class="search-input">
+                        <button class="search-btn">🔍 Search</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>Email : Khudkibook@gmail.com</p>
+                    <p>Contact : 122121212</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="books.html">Books</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Join Us</h4>
+                    <input type="email" placeholder="Enter Your Email" class="footer-input">
+                    <button class="btn btn-secondary">Submit</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

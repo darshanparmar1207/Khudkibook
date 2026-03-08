@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khudkibook - Books</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Josefin+Slab:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo-section">
+                    <img src="bg.png" alt="Khudkibook Logo" class="logo">
+                    <span class="brand-name">Khudkibook</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="books.html" class="nav-link active">Books</a>
+                    <a href="categories.html" class="nav-link">Categories</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link login-btn">Login</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Info Banner -->
+    <section class="info-banner">
+        <div class="container">
+            <div class="banner-content">
+                <p class="banner-text">Notes, Old Papers, and Popular Books — Everything You Need in One Place.</p>
+                <p class="banner-subtext">Also available on Google Play Store for learning anytime, anywhere.</p>
+                <div class="social-links">
+                    <div class="social-item">
+                        <span class="social-icon">▶️</span>
+                        <span>Khudkibook</span>
+                    </div>
+                    <div class="social-item">
+                        <span class="social-icon">📷</span>
+                        <span>khudkibook</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="books-search">
+        <div class="container">
+            <div class="search-controls">
+                <select class="university-select">
+                    <option>University</option>
+                    <option>VTU</option>
+                    <option>BU</option>
+                    <option>KU</option>
+                </select>
+                <div class="search-input-wrapper">
+                    <input type="text" placeholder="Enter Subject Name / Subject Code" class="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Grid -->
+    <section class="books-grid-section">
+        <div class="container">
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="ddcet.jpg" alt="Book Cover">
+                    </div>
+                    <button class="btn btn-primary">Download Now</button>
+                </div>
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="ddcet.jpg" alt="Book Cover">
+                    </div>
+                    <button class="btn btn-primary">Download Now</button>
+                </div>
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="ddcet.jpg" alt="Book Cover">
+                    </div>
+                    <button class="btn btn-primary">Download Now</button>
+                </div>
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="ddcet.jpg" alt="Book Cover">
+                    </div>
+                    <button class="btn btn-primary">Download Now</button>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn">&lt;</button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span class="page-dots">........</span>
+                <button class="page-btn">10</button>
+                <button class="page-btn">&gt;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>Email : Khudkibook@gmail.com</p>
+                    <p>Contact : 122121212</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="books.html">Books</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Join Us</h4>
+                    <input type="email" placeholder="Enter Your Email" class="footer-input">
+                    <button class="btn btn-secondary">Submit</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
